@@ -32,9 +32,9 @@ This makes it ideal for early-stage experiments in generative art and encrypted 
 
 ---
 
-## 🔢 Why ASCII Instead of `hashlib`?
+## Why ASCII Instead of `hashlib`?
 
-Originally, we planned to use `hashlib` to generate SHA-256 hashes. However, **Processing.py does not support external Python libraries like `hashlib`**. To stay within its constraints, we used a creative workaround:
+Originally, I planned to use `hashlib` to generate SHA-256 hashes. However, **Processing.py does not support external Python libraries like `hashlib`**. To stay within its constraints, we used a creative workaround:
 
 - Each character in the input string is converted to its **ASCII value** (e.g., `"A"` → `65`)
 - These numeric values are then mapped to RGB color channels using modular arithmetic
@@ -54,7 +54,7 @@ This method allows us to treat **text as data**, and **data as color** — a poe
 
 ---
 
-## 📸 Example Output
+## Example Output
 
 ![img.png](img.png)
 
